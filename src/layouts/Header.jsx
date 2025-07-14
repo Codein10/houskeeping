@@ -79,10 +79,10 @@ export const Header = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2">
             <div className="w-8 h-8 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-lg">C</span>
+              <span className="text-white font-bold text-lg">K</span>
             </div>
             <span className=" font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-              CleanSpace
+              Krazy Clean Hygiene Solutions
             </span>
           </Link>
 
@@ -210,15 +210,6 @@ export const Header = () => {
                     </button>
                     <button
                       onClick={() => {
-                        navigate('/wishlist');
-                        setShowUserMenu(false);
-                      }}
-                      className="w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 flex items-center"
-                    >
-                      ❤️ Wishlist
-                    </button>
-                    <button
-                      onClick={() => {
                         navigate('/profile');
                         setShowUserMenu(false);
                       }}
@@ -293,7 +284,6 @@ export const Header = () => {
                 <Link to="/login" className="block text-gray-700 hover:text-blue-600 font-medium">Sign In</Link>
                 <Link to="/register" className="block text-gray-700 hover:text-blue-600 font-medium">Create Account</Link>
                 <Link to="/orders" className="block text-gray-700 hover:text-blue-600 font-medium">📦 Orders</Link>
-                <Link to="/wishlist" className="block text-gray-700 hover:text-blue-600 font-medium">❤️ Wishlist</Link>
                 <Link to="/profile" className="block text-gray-700 hover:text-blue-600 font-medium">👤 Profile</Link>
                 <Link to="/help" className="block text-gray-700 hover:text-blue-600 font-medium">❓ Help & Support</Link>
               </div>

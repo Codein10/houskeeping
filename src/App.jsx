@@ -6,6 +6,11 @@ import { ProductDetail } from "./pages/ProductDetail";
 import { Categories } from "./pages/Categories";
 import { Cart } from "./pages/Cart";
 import { Checkout } from "./pages/Checkout";
+import { Login } from "./pages/Login";
+import { ForgotPassword } from "./pages/ForgotPassword";
+import { Register } from "./pages/Register";
+import { About } from "./pages/About";
+import { Dashboard } from "./pages/Dashboard";
 import { Header } from "./layouts/Header";
 import { Footer } from "./layouts/Footer";
 
@@ -22,6 +27,11 @@ const App = () => {
           <Route path="/categories" element={<Categories />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/checkout" element={<Checkout />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/register" element={<Register />} />
+          <Route path="/forgot-password" element={<ForgotPassword />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/dashboard" element={<Dashboard />} />
         </Routes>
       </main>
       <Footer />

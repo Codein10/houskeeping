@@ -10,9 +10,9 @@ export const Footer = () => (
         <div>
           <div className="flex items-center space-x-2 mb-6">
             <div className="w-8 h-8 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-lg">C</span>
+              <span className="text-white font-bold text-lg">K</span>
             </div>
-            <span className="text-xl font-bold">CleanSpace</span>
+            <span className="text-xl font-bold">Krazy Clean Hygiene Solutions</span>
           </div>
           <p className="text-gray-400 text-sm leading-relaxed">
             Your trusted partner for all housekeeping and cleaning supplies. 
@@ -53,17 +53,17 @@ export const Footer = () => (
           <div className="space-y-3">
             <div className="flex items-center space-x-3">
               <Phone className="w-4 h-4 text-gray-400" />
-              <span className="text-gray-400">+91 98765 43210</span>
+              <span className="text-gray-400">9540383305</span>
             </div>
             <div className="flex items-center space-x-3">
               <Mail className="w-4 h-4 text-gray-400" />
-              <span className="text-gray-400">info@cleanspace.com</span>
+              <span className="text-gray-400">krazycleanhygiene@gmail.com</span>
             </div>
             <div className="flex items-start space-x-3">
               <MapPin className="w-4 h-4 text-gray-400 mt-1" />
               <span className="text-gray-400 text-sm">
-                123 Clean Street<br />
-                Mumbai, Maharashtra 400001
+                Office No. F-02A, H-119, sector-63,<br />
+                Noida (U.P)
               </span>
             </div>
           </div>
@@ -72,7 +72,7 @@ export const Footer = () => (
 
       <div className="border-t border-gray-800 mt-8 pt-8 text-center">
         <p className="text-gray-400 text-sm">
-          © 2025 CleanSpace. All rights reserved. | Privacy Policy | Terms of Service
+          © 2025 Krazy Clean Hygiene Solutions. All rights reserved. | Privacy Policy | Terms of Service
         </p>
       </div>
     </div>
